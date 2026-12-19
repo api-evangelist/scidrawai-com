@@ -1,4 +1,4 @@
-# SciDraw AI (OpenSciFig)
+# SciDraw AI
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,117 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SciDraw AI (OpenSciFig) is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://scidrawai.com
+SciDraw AI provides a free AI-powered scientific drawing platform that creates and revises research figures, diagrams, and posters. Users can generate graphical abstracts, PRISMA flowcharts, CONSORT diagrams, microplate layouts, and scientific poster specifications from text prompts or methods sections. The service operates without sign‑up or API keys, offering export options in SVG, PNG, PPTX and other formats for journal‑ready publication. It also offers a deterministic Model Context Protocol (MCP) JSON‑RPC API for programmatic access to the same capabilities.
+
+**Areas:** Scientific Drawing · AI Illustration · Research Figures · Vector Export
+
+## SciDraw AI on APIs.io
+
+Everything profiled for SciDraw AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/scidrawai-com/](https://apis.io/providers/scidrawai-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [SciDraw AI Flowcharts API](https://apis.io/apis/scidrawai-com/scidrawai-com-flowcharts-api/) — Deterministic PRISMA 2020 and CONSORT 2025 SVG generators
+- [SciDraw AI Lab Templates API](https://apis.io/apis/scidrawai-com/scidrawai-com-lab-templates-api/) — Microplate (24/48/96/384-well) SVG and CSV generators
+- [SciDraw AI MCP API](https://apis.io/apis/scidrawai-com/scidrawai-com-mcp-api/) — Streamable HTTP Model Context Protocol (JSON-RPC 2.0)
+- [SciDraw AI Publishing Specs API](https://apis.io/apis/scidrawai-com/scidrawai-com-publishing-specs-api/) — Graphical abstract specs and scientific poster calculations
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [SciDraw AI Agentic Access](https://apis.io/agentic-access/scidrawai-com/scidrawai-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SciDraw AI API Rules](https://apis.io/rules/scidrawai-com/scidrawai-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SciDraw AI Domain Security](https://apis.io/security/scidrawai-com/scidrawai-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [SciDraw AI Plans Pricing](https://apis.io/plans/scidrawai-com/scidrawai-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://scidrawai.com)
+- [Documentation](https://scidrawai.com/mcp)
+- [API reference](https://scidrawai.com/changelog)
+- [Pricing](https://scidrawai.com/pricing)
+- [Blog](https://scidrawai.com/blog)
+- [Terms of service](https://scidrawai.com/terms)
+- [Privacy policy](https://scidrawai.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 43.7** — developing · rubric 0.30.0 · scored 2026-12-19
+
+| Facet | Score |
+|---|---|
+| Discoverability | 63.3 |
+| Contract quality | 46.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 25.5 |
+| Access clarity | 48.5 |
+
+**Agent readiness 29.9** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/scidrawai-com/](https://apis.io/providers/scidrawai-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SciDraw AI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/scidrawai-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
